@@ -1,6 +1,6 @@
 # Timely
 
-Employee and project timesheet system with payroll, built serverless on AWS for COMP 4968.
+Employee and project timesheet system with payroll, built serverless on AWS
 
 ## Architecture
 
